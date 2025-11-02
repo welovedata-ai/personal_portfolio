@@ -1,36 +1,94 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Victoria Emerson - Portfolio Website
+
+A modern, responsive portfolio website showcasing the professional background, skills, and achievements of Victoria Emerson - Chief Operating Officer, Data Analyst, and AI Specialist.
+
+## Features
+
+- 🎨 Modern, clean UI with gradient backgrounds and smooth animations
+- 🌓 Dark mode support (automatic based on system preferences)
+- 📱 Fully responsive design (mobile, tablet, desktop)
+- ⚡ Built with Next.js 16 and React 19
+- 🎯 Sections include:
+  - Profile with contact information
+  - About section
+  - Products Built showcase
+  - Professional Background timeline
+  - Education and certifications
+  - Technical Skills grid
+  - Professional Memberships
 
 ## Getting Started
 
-First, run the development server:
+First, install the dependencies:
+
+```bash
+npm install
+```
+
+Then, run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the portfolio.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Framework:** Next.js 16.0.1
+- **UI Library:** React 19.2.0
+- **Styling:** Tailwind CSS v4
+- **Typography:** Geist Font Family
+- **Language:** TypeScript
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+portfolio/
+├── app/
+│   ├── favicon.ico          # Site favicon
+│   ├── globals.css          # Global styles and Tailwind imports
+│   ├── layout.tsx           # Root layout with metadata
+│   └── page.tsx             # Main portfolio page
+├── public/
+│   └── Images/
+│       ├── banner.png       # Header banner image
+│       └── profile_picture.png  # Profile photo
+└── README.md
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Customisation
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+To update the portfolio content:
 
-## Deploy on Vercel
+1. Edit `app/page.tsx` to modify sections, add/remove content
+2. Update `app/layout.tsx` to change metadata and SEO information
+3. Modify `app/globals.css` to adjust global styles and colour schemes
+4. Replace images in `public/Images/` with your own
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Deployment
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Deploy on Vercel (Recommended)
+
+The easiest way to deploy is using [Vercel](https://vercel.com):
+
+1. Push your code to GitHub
+2. Import your repository on Vercel
+3. Vercel will automatically detect Next.js and deploy
+
+### Other Platforms
+
+You can also deploy to:
+- **Netlify:** Use the Next.js build adapter
+- **AWS Amplify:** Follow Next.js deployment guide
+- **Self-hosted:** Use `npm run build` and `npm start`
+
+## Contact
+
+- **Email:** victoriaemersonuk@outlook.com
+- **LinkedIn:** [linkedin.com/in/vicky-emerson](https://www.linkedin.com/in/vicky-emerson/)
+- **Location:** Coalville, Leicestershire, UK
+
+---
+
+Built with ❤️ using Next.js and Tailwind CSS
